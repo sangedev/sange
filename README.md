@@ -1,5 +1,10 @@
 # Sange
 
+> **This package is retired.** sange is now a single Go binary from
+> [sangehq/sange](https://github.com/sangehq/sange). Download it from the
+> [GitHub release page](https://github.com/sangehq/sange/releases) and verify it against
+> `checksums.txt`. This PyPI package and the `sange.sh` install script are no longer maintained.
+
 > Local-first developer-experience layer between humans and their
 > version-control systems — eliminating boilerplate, enforcing safety,
 > embedding AI assistance into every commit, branch, and release, and
