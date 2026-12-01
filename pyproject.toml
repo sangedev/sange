@@ -131,7 +131,7 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://opensource.simtabi.com/products/sange"
+Homepage = "https://github.com/sangehq/sange/releases"
 Documentation = "https://opensource.simtabi.com/documentation/sange"
 Repository = "https://github.com/simsange/sange"
 Issues = "https://github.com/simsange/sange/issues"
