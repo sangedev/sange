@@ -1044,6 +1044,12 @@ dogfoods its own lifecycle. Until then, this file is maintained by hand.
   length 8 on a four-character alphabet and bounds the near-miss case at 0.5 s.
 
 
+## [0.1.0.post2] - 2026-12-01
+
+### Changed
+
+- Retired this package: the README now says sange moved to the Go binary from sangehq/sange, and the homepage points at its release page. The PyPI release is built from 0.1.0.post1 on `release/0.1`, with no code changes.
+
 ## [0.1.0.post1] — 2026-05-16
 
 **The real first published release.** v0.1.0 shipped against
